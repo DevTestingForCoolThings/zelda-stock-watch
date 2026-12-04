@@ -89,16 +89,16 @@
       "warned_broken": false
     },
     "https://www.nintendo.com/en-ca/store/products/nintendo-switch-2-carrying-case-screen-protector-the-legend-of-zelda-40th-anniversary-edition-127073": {
-      "buyable": false,
-      "detail": "isSalableQty=False schema=OutOfStock $49.99",
+      "buyable": true,
+      "detail": "isSalableQty=True schema=InStock $49.99",
       "fails": 0,
-      "last_alerted": "2026-12-04T23:30:45+00:00",
+      "last_alerted": "2026-12-04T23:40:24+00:00",
       "last_error": null,
       "warned_broken": false
     },
     "https://www.nintendo.com/en-ca/store/products/nintendo-switch-2-pro-controller-display-stand-the-legend-of-zelda-40th-anniversary-edition-127076": {
-      "buyable": true,
-      "detail": "isSalableQty=True schema=InStock $139.99",
+      "buyable": false,
+      "detail": "isSalableQty=False schema=OutOfStock $139.99",
       "fails": 0,
       "last_alerted": "2026-12-04T23:15:23+00:00",
       "last_error": null,
