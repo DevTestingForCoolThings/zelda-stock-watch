@@ -107,10 +107,10 @@
     "https://www.nintendo.com/en-ca/store/products/nintendo-switch-2-pro-controller-the-legend-of-zelda-40th-anniversary-edition-127074": {
       "buyable": false,
       "detail": "isSalableQty=False schema=OutOfStock $124.99",
-      "fails": 5,
+      "fails": 6,
       "last_alerted": "2026-11-12T21:25:14+00:00",
       "last_error": "HTTP Error 404: Not Found",
-      "warned_broken": false
+      "warned_broken": true
     },
     "https://www.nintendo.com/en-ca/store/products/nintendo-switch-2-the-legend-of-zelda-40th-anniversary-edition-121642": {
       "buyable": false,
